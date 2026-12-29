@@ -10,7 +10,7 @@ src="https://raw.githubusercontent.com/devSouvik/devSouvik/master/gif3.gif">
 
 ## 🚀 About Me
 
-- 💼 Software Engineer with **4+ years of experience** building **enterprise-grade applications**
+- 💼 Software Engineer with **5+ years of experience** building **enterprise-grade applications**
 - 🌍 Engineering **remittance and payment systems** supporting **100K+ daily transactions**
 - 🏦 Experienced in **Fintech, Banking, Payments, ERP, CRM & Insurance Solutions**
 - 🔭 Currently contributing to **large-scale financial platforms** at **Inficare Pvt. Ltd.**
@@ -200,7 +200,7 @@ ASP.NET Core, MSSQL, REST APIs
 
 ## 🤝 Connect With Me
 
-- Website: https://jeevanbhandari.vercel.app/
+- Website: jeevanbhandari1.com.np
 - LinkedIn: www.linkedin.com/in/jeevan-bhandari-6bb2851b9
 - Email: jeewonbh@gmail.com
 - GitHub: github.com/jeewanbhandari
